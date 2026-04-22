@@ -21,8 +21,7 @@ FinBuddy is a native Android expense tracking application built using Kotlin tha
 # 🚀 Getting Started
 Follow these steps to run the project locally.
 
-Prerequisites
-Make sure you have:
+Prerequisites:
 - Android Studio (Hedgehog / Iguana / Jellyfish)
 - JDK 17
 - Android SDK (API 26+)
