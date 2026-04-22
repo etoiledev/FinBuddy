@@ -1,0 +1,3 @@
+com.example.finbuddy.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme

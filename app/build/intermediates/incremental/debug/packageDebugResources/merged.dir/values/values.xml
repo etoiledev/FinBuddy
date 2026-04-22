@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amount_purple">#6200EE</color>
+    <color name="background_grey">#F0EDFA</color>
+    <color name="black">#FF000000</color>
+    <color name="delete_red">#F44336</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">FinBuddy</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="dialog_delete_message">Are you sure you want to remove this expense?</string>
+    <string name="dialog_delete_title">Delete Expense</string>
+    <string name="fab_content_desc">Add expense</string>
+    <string name="hint_amount">0.00</string>
+    <string name="hint_note">e.g. Lunch at office</string>
+    <string name="label_add_expense">Add Expense</string>
+    <string name="label_amount">Amount (₹)</string>
+    <string name="label_category">Category</string>
+    <string name="label_note">Note (optional)</string>
+    <string name="label_todays_spending">Today\'s Spending</string>
+    <style name="Theme.FinBuddy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        
+        <item name="android:windowBackground">@color/background_grey</item>
+    </style>
+    <style name="Theme.FinBuddy.AlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/purple_500</item>
+    </style>
+</resources>

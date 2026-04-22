@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.finbuddy.app-mergeDebugResources-3:/layout/item_expense.xml",
+        "source": "com.example.finbuddy.app-main-6:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.finbuddy.app-mergeDebugResources-3:/layout/dialog_add_expense.xml",
+        "source": "com.example.finbuddy.app-main-6:/layout/dialog_add_expense.xml"
+    },
+    {
+        "merged": "com.example.finbuddy.app-mergeDebugResources-3:/layout/activity_main.xml",
+        "source": "com.example.finbuddy.app-main-6:/layout/activity_main.xml"
+    }
+]

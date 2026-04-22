@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FinBuddy</string>
+    <string name="label_todays_spending">Today\'s Spending</string>
+    <string name="label_add_expense">Add Expense</string>
+    <string name="label_amount">Amount (₹)</string>
+    <string name="label_category">Category</string>
+    <string name="label_note">Note (optional)</string>
+    <string name="hint_amount">0.00</string>
+    <string name="hint_note">e.g. Lunch at office</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_delete">Delete</string>
+    <string name="dialog_delete_title">Delete Expense</string>
+    <string name="dialog_delete_message">Are you sure you want to remove this expense?</string>
+    <string name="fab_content_desc">Add expense</string>
+</resources>

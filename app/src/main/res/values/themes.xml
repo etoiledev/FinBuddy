@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        Base application theme.
+        Inherits from Theme.MaterialComponents.DayNight.NoActionBar so we can
+        use all Material Components widgets (TextInputLayout, MaterialButton, FAB)
+        while managing our own toolbar / header.
+    -->
+    <style name="Theme.FinBuddy" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand colour: purple #6200EE -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary accent: teal -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Status bar matches the dark purple variant -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/background_grey</item>
+    </style>
+
+    <!-- AlertDialog uses a light theme for readability -->
+    <style name="Theme.FinBuddy.AlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/purple_500</item>
+    </style>
+
+</resources>
